@@ -91,3 +91,4 @@ axes[1].set_ylabel("Monto de Transacción ($ USD)")
 
 plt.tight_layout()
 plt.show()
+print("Alexandro Aguilar NC 0007")
